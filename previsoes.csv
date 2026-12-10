@@ -1,0 +1,121 @@
+avaliacao,mensagem,rotulo_real,rotulo_previsto
+fora_do_treino,Como faço para configurar o fogão elétrico?,suporte,suporte
+fora_do_treino,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+fora_do_treino,Quais são as condições de pagamento para o aspirador de pó?,venda,suporte
+fora_do_treino,"O produto de vocês veio com defeito, quero reembolso",suporte,suporte
+fora_do_treino,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+fora_do_treino,"A minha cafeteira não está funcionando, como proceder?",suporte,suporte
+fora_do_treino,Gostaria de adquirir um novo liquidificador.,venda,venda
+fora_do_treino,"Meu ar-condicionado está com um ruído estranho, o que pode ser?",suporte,suporte
+fora_do_treino,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+fora_do_treino,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+fora_do_treino,Quais são os procedimentos para troca do produto?,suporte,suporte
+fora_do_treino,"Olá, gostaria de fazer a aquisição do novo produto",venda,venda
+fora_do_treino,Poderia me informar sobre as promoções de colchões?,venda,venda
+fora_do_treino,Estou interessado na linha de produtos de iluminação.,venda,venda
+fora_do_treino,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+fora_do_treino,As máquinas de lavar estão com desconto?,venda,suporte
+fora_do_treino,Tenho interesse no combo de utensílios de cozinha.,venda,venda
+fora_do_treino,"O manual do produto não veio na caixa, poderiam enviar?",suporte,suporte
+fora_do_treino,Preciso de ajuda para instalar a máquina de lavar.,suporte,venda
+fora_do_treino,"Vi que as geladeiras estão em promoção, qual a melhor?",venda,venda
+teste_oficial,Quais são os procedimentos para troca do produto?,suporte,suporte
+teste_oficial,"Vi que as geladeiras estão em promoção, qual a melhor?",venda,venda
+teste_oficial,"Meu ar-condicionado está com um ruído estranho, o que pode ser?",suporte,suporte
+teste_oficial,Preciso de ajuda para instalar a máquina de lavar.,suporte,suporte
+teste_oficial,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+teste_oficial,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+teste_oficial,"Olá, gostaria de fazer a aquisição do novo produto",venda,venda
+teste_oficial,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+teste_oficial,Como faço para configurar o fogão elétrico?,suporte,suporte
+teste_oficial,Quais são as condições de pagamento para o aspirador de pó?,venda,venda
+teste_oficial,Quais são as condições de pagamento para o aspirador de pó?,venda,venda
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,Preciso de ajuda para instalar a máquina de lavar.,suporte,suporte
+teste_oficial,Estou interessado na linha de produtos de iluminação.,venda,venda
+teste_oficial,"O manual do produto não veio na caixa, poderiam enviar?",suporte,suporte
+teste_oficial,Poderia me informar sobre as promoções de colchões?,venda,venda
+teste_oficial,"O produto de vocês veio com defeito, quero reembolso",suporte,suporte
+teste_oficial,"O produto de vocês veio com defeito, quero reembolso",suporte,suporte
+teste_oficial,"O produto de vocês veio com defeito, quero reembolso",suporte,suporte
+teste_oficial,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+teste_oficial,Quais são os procedimentos para troca do produto?,suporte,suporte
+teste_oficial,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+teste_oficial,"Meu ar-condicionado está com um ruído estranho, o que pode ser?",suporte,suporte
+teste_oficial,"A minha cafeteira não está funcionando, como proceder?",suporte,suporte
+teste_oficial,Estou interessado na linha de produtos de iluminação.,venda,venda
+teste_oficial,"Olá, gostaria de fazer a aquisição do novo produto",venda,venda
+teste_oficial,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+teste_oficial,Preciso de ajuda para instalar a máquina de lavar.,suporte,suporte
+teste_oficial,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+teste_oficial,Poderia me informar sobre as promoções de colchões?,venda,venda
+teste_oficial,Gostaria de adquirir um novo liquidificador.,venda,venda
+teste_oficial,"Vi que as geladeiras estão em promoção, qual a melhor?",venda,venda
+teste_oficial,Como faço para configurar o fogão elétrico?,suporte,suporte
+teste_oficial,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+teste_oficial,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+teste_oficial,Poderia me informar sobre as promoções de colchões?,venda,venda
+teste_oficial,"O produto de vocês veio com defeito, quero reembolso",suporte,suporte
+teste_oficial,"Vi que as geladeiras estão em promoção, qual a melhor?",venda,venda
+teste_oficial,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+teste_oficial,Quais são as condições de pagamento para o aspirador de pó?,venda,venda
+teste_oficial,"O manual do produto não veio na caixa, poderiam enviar?",suporte,suporte
+teste_oficial,Tenho interesse no combo de utensílios de cozinha.,venda,venda
+teste_oficial,Gostaria de adquirir um novo liquidificador.,venda,venda
+teste_oficial,"Vi que as geladeiras estão em promoção, qual a melhor?",venda,venda
+teste_oficial,Tenho interesse no combo de utensílios de cozinha.,venda,venda
+teste_oficial,Quais são as condições de pagamento para o aspirador de pó?,venda,venda
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,"A minha cafeteira não está funcionando, como proceder?",suporte,suporte
+teste_oficial,"O manual do produto não veio na caixa, poderiam enviar?",suporte,suporte
+teste_oficial,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+teste_oficial,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+teste_oficial,"O manual do produto não veio na caixa, poderiam enviar?",suporte,suporte
+teste_oficial,Gostaria de adquirir um novo liquidificador.,venda,venda
+teste_oficial,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+teste_oficial,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,Gostaria de adquirir um novo liquidificador.,venda,venda
+teste_oficial,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+teste_oficial,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+teste_oficial,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+teste_oficial,Estou interessado na linha de produtos de iluminação.,venda,venda
+teste_oficial,Como faço para configurar o fogão elétrico?,suporte,suporte
+teste_oficial,"O manual do produto não veio na caixa, poderiam enviar?",suporte,suporte
+teste_oficial,"O manual do produto não veio na caixa, poderiam enviar?",suporte,suporte
+teste_oficial,Tenho interesse no combo de utensílios de cozinha.,venda,venda
+teste_oficial,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+teste_oficial,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+teste_oficial,Preciso de ajuda para instalar a máquina de lavar.,suporte,suporte
+teste_oficial,As máquinas de lavar estão com desconto?,venda,venda
+teste_oficial,Estou interessado na linha de produtos de iluminação.,venda,venda
+teste_oficial,Tenho interesse no combo de utensílios de cozinha.,venda,venda
+teste_oficial,Quais são as condições de pagamento para o aspirador de pó?,venda,venda
+teste_oficial,Poderia me informar sobre as promoções de colchões?,venda,venda
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,"Meu ar-condicionado está com um ruído estranho, o que pode ser?",suporte,suporte
+teste_oficial,Poderia me informar sobre as promoções de colchões?,venda,venda
+teste_oficial,Quais são os procedimentos para troca do produto?,suporte,suporte
+teste_oficial,Tenho interesse no combo de utensílios de cozinha.,venda,venda
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+teste_oficial,"Tudo bom, queria verificar como funciona a TV Smart x0912",suporte,suporte
+teste_oficial,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+teste_oficial,Estou interessado na linha de produtos de iluminação.,venda,venda
+teste_oficial,"Quero comprar um micro-ondas, vocês têm sugestões?",venda,venda
+teste_oficial,"Olá, gostaria de fazer a aquisição do novo produto",venda,venda
+teste_oficial,"A minha cafeteira não está funcionando, como proceder?",suporte,suporte
+teste_oficial,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+teste_oficial,"O produto de vocês veio com defeito, quero reembolso",suporte,suporte
+teste_oficial,Gostaria de saber mais sobre os preços dos fogões.,venda,venda
+teste_oficial,Gostaria de adquirir um novo liquidificador.,venda,venda
+teste_oficial,Tenho interesse no combo de utensílios de cozinha.,venda,venda
+teste_oficial,"A entrega foi feita incompleta, como resolver?",suporte,suporte
+teste_oficial,Quais são as condições de pagamento para o aspirador de pó?,venda,venda
+teste_oficial,A garantia cobre o reparo do meu refrigerador?,suporte,suporte
+teste_oficial,Estou interessado na linha de produtos de iluminação.,venda,venda
